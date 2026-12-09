@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icons/logo.png" alt="Triumphus Logo" width="240" height="240"/>
+  <img src="logo.png" alt="Triumphus Logo" width="240" height="240"/>
 </p>
 
 # Triumphus Müzik Çalar 🎵
